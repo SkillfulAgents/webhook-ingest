@@ -1,0 +1,13 @@
+{
+  "id": "whep_69b92de3-ddae-4bb4-8c45-bc26e80b22f8",
+  "name": "harness: square-payment",
+  "status": "active",
+  "verification": {
+    "algorithm": "hmac-sha256",
+    "encoding": "base64",
+    "header": "x-square-hmacsha256-signature",
+    "template": "{url}{body}",
+    "secret": "harness_square_signature_key"
+  },
+  "filterExp": null
+}

@@ -1,0 +1,7 @@
+{
+  "id": "whep_cce9c3f5-3b48-449d-8f1d-9ca2fab9a96a",
+  "name": "harness: filter-non-json-body-fail-open",
+  "status": "active",
+  "verification": null,
+  "filterExp": "body.action == \"update\""
+}

@@ -1,0 +1,13 @@
+{
+  "id": "whep_4f0ddc80-7746-43be-81a0-091a77ac9c92",
+  "name": "harness: tampered-body",
+  "status": "active",
+  "verification": {
+    "algorithm": "hmac-sha256",
+    "encoding": "hex",
+    "header": "x-harness-signature",
+    "template": "{body}",
+    "secret": "harness-signing-secret"
+  },
+  "filterExp": null
+}

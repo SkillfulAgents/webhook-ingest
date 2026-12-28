@@ -1,0 +1,7 @@
+{
+  "id": "whep_cecae051-db73-49ad-8acb-a35b1b5be7d8",
+  "name": "harness: github-filter-header-drop",
+  "status": "active",
+  "verification": null,
+  "filterExp": "headers[\"x-github-event\"] == \"issues\" && body.action == \"opened\""
+}

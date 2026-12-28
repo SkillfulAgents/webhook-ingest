@@ -1,0 +1,13 @@
+{
+  "id": "whep_a88633fb-36ae-473d-8719-b04c3effe6e8",
+  "name": "harness: linear-issue",
+  "status": "active",
+  "verification": {
+    "algorithm": "hmac-sha256",
+    "encoding": "hex",
+    "header": "linear-signature",
+    "template": "{body}",
+    "secret": "harness_linear_signing_secret"
+  },
+  "filterExp": null
+}

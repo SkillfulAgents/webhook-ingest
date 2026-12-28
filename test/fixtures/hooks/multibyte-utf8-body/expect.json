@@ -1,0 +1,12 @@
+{
+  "status": 200,
+  "kept": {
+    "count": 1,
+    "envelope": {
+      "kind": "event",
+      "verified": true,
+      "body_encoding": "utf8",
+      "body": "{\"name\":\"日本語テスト 🚀 émojis\"}"
+    }
+  }
+}

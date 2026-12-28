@@ -1,0 +1,13 @@
+{
+  "id": "whep_5b8af44f-268d-4766-8190-c55d808597bf",
+  "name": "harness: stripe-filter-verified-pass",
+  "status": "active",
+  "verification": {
+    "algorithm": "hmac-sha256",
+    "encoding": "hex",
+    "header": "stripe-signature",
+    "template": "{timestamp}.{body}",
+    "secret": "whsec_harness_stripe_secret"
+  },
+  "filterExp": "verified && body.type == \"invoice.payment_failed\""
+}

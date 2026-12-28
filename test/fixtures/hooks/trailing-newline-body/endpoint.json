@@ -1,0 +1,13 @@
+{
+  "id": "whep_f9982f3e-4297-4662-868a-0bb26e245692",
+  "name": "harness: trailing-newline-body",
+  "status": "active",
+  "verification": {
+    "algorithm": "hmac-sha256",
+    "encoding": "hex",
+    "header": "x-harness-signature",
+    "template": "{body}",
+    "secret": "harness-signing-secret"
+  },
+  "filterExp": null
+}

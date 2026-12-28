@@ -1,0 +1,13 @@
+{
+  "id": "whep_39cf762b-c61c-4473-85ea-3ac5000cf310",
+  "name": "harness: utf8-bom-body",
+  "status": "active",
+  "verification": {
+    "algorithm": "hmac-sha256",
+    "encoding": "hex",
+    "header": "x-harness-signature",
+    "template": "{body}",
+    "secret": "harness-signing-secret"
+  },
+  "filterExp": null
+}

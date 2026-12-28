@@ -1,0 +1,13 @@
+{
+  "id": "whep_6cc8335a-6037-4ec9-8c15-03766253af59",
+  "name": "harness: stripe-rotation",
+  "status": "active",
+  "verification": {
+    "algorithm": "hmac-sha256",
+    "encoding": "hex",
+    "header": "stripe-signature",
+    "template": "{timestamp}.{body}",
+    "secret": "whsec_harness_stripe_secret"
+  },
+  "filterExp": null
+}

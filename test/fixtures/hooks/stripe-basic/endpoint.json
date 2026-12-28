@@ -1,0 +1,13 @@
+{
+  "id": "whep_1a458c99-3aea-463e-82f2-ca7147e6b99f",
+  "name": "harness: stripe-basic",
+  "status": "active",
+  "verification": {
+    "algorithm": "hmac-sha256",
+    "encoding": "hex",
+    "header": "stripe-signature",
+    "template": "{timestamp}.{body}",
+    "secret": "whsec_harness_stripe_secret"
+  },
+  "filterExp": null
+}

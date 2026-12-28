@@ -1,0 +1,13 @@
+{
+  "id": "whep_59441863-a96c-4a83-8e5e-89a88b5610ec",
+  "name": "harness: crlf-body",
+  "status": "active",
+  "verification": {
+    "algorithm": "hmac-sha256",
+    "encoding": "hex",
+    "header": "x-harness-signature",
+    "template": "{body}",
+    "secret": "harness-signing-secret"
+  },
+  "filterExp": null
+}

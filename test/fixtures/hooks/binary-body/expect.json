@@ -1,0 +1,12 @@
+{
+  "status": 200,
+  "kept": {
+    "count": 1,
+    "envelope": {
+      "kind": "event",
+      "verified": true,
+      "body_encoding": "base64",
+      "body": "iVBORw0KGgoA//4B"
+    }
+  }
+}

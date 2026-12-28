@@ -1,0 +1,13 @@
+{
+  "id": "whep_f27ffd64-eac8-4b60-8fb0-27d9dc5b2391",
+  "name": "harness: uppercase-hex-signature",
+  "status": "active",
+  "verification": {
+    "algorithm": "hmac-sha256",
+    "encoding": "hex",
+    "header": "x-harness-signature",
+    "template": "{body}",
+    "secret": "harness-signing-secret"
+  },
+  "filterExp": null
+}

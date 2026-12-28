@@ -1,0 +1,7 @@
+{
+  "id": "whep_eaa66b18-9f67-42fb-8d25-563117bdf3f1",
+  "name": "harness: filter-query-param-pass",
+  "status": "active",
+  "verification": null,
+  "filterExp": "query.env == \"prod\" && body.deploy == \"finished\""
+}

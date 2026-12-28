@@ -1,0 +1,7 @@
+{
+  "id": "whep_48a427bf-5ad9-4d3c-8bf3-3e4db923f496",
+  "name": "harness: github-filter-header-pass",
+  "status": "active",
+  "verification": null,
+  "filterExp": "headers[\"x-github-event\"] == \"issues\" && body.action == \"opened\""
+}

@@ -1,0 +1,13 @@
+{
+  "id": "whep_9ff4150b-fd91-40e1-8c6e-bada7ff83439",
+  "name": "harness: missing-signature-header",
+  "status": "active",
+  "verification": {
+    "algorithm": "hmac-sha256",
+    "encoding": "hex",
+    "header": "x-harness-signature",
+    "template": "{body}",
+    "secret": "harness-signing-secret"
+  },
+  "filterExp": null
+}

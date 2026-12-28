@@ -1,0 +1,13 @@
+{
+  "id": "whep_038f6b10-570c-4b87-8b70-bda04b63d6c7",
+  "name": "harness: linear-filter-pass",
+  "status": "active",
+  "verification": {
+    "algorithm": "hmac-sha256",
+    "encoding": "hex",
+    "header": "linear-signature",
+    "template": "{body}",
+    "secret": "harness_linear_signing_secret"
+  },
+  "filterExp": "headers[\"linear-event\"] == \"Issue\" && body.action == \"update\" && has(body.updatedFrom.assigneeId)"
+}

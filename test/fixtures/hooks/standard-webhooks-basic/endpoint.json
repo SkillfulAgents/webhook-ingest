@@ -1,0 +1,16 @@
+{
+  "id": "whep_452c7609-194e-47aa-8548-fcfe214a3492",
+  "name": "harness: standard-webhooks-basic",
+  "status": "active",
+  "verification": {
+    "algorithm": "hmac-sha256",
+    "encoding": "base64",
+    "header": "webhook-signature",
+    "template": "{webhook_id}.{timestamp}.{body}",
+    "timestamp_header": "webhook-timestamp",
+    "webhook_id_header": "webhook-id",
+    "secret": "MfKQ9r8GKYqrTwjUPD8ILPZIo2LaLaSw",
+    "secret_encoding": "base64"
+  },
+  "filterExp": null
+}

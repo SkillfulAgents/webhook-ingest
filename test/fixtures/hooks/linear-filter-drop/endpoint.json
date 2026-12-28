@@ -1,0 +1,13 @@
+{
+  "id": "whep_3b2794f1-63ed-4756-8c1e-25544ffcca1a",
+  "name": "harness: linear-filter-drop",
+  "status": "active",
+  "verification": {
+    "algorithm": "hmac-sha256",
+    "encoding": "hex",
+    "header": "linear-signature",
+    "template": "{body}",
+    "secret": "harness_linear_signing_secret"
+  },
+  "filterExp": "body.type == \"Issue\" && body.action == \"create\""
+}

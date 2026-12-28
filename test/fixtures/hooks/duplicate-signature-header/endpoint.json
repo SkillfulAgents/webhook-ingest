@@ -1,0 +1,13 @@
+{
+  "id": "whep_6907643b-c0cd-42ee-851a-82d6909df1e7",
+  "name": "harness: duplicate-signature-header",
+  "status": "active",
+  "verification": {
+    "algorithm": "hmac-sha256",
+    "encoding": "hex",
+    "header": "x-harness-signature",
+    "template": "{body}",
+    "secret": "harness-signing-secret"
+  },
+  "filterExp": null
+}

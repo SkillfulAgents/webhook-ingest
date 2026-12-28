@@ -1,0 +1,7 @@
+{
+  "id": "whep_653f91f6-5f40-4954-8fa3-db875f5775c2",
+  "name": "harness: filter-non-boolean-fail-open",
+  "status": "active",
+  "verification": null,
+  "filterExp": "body.action"
+}

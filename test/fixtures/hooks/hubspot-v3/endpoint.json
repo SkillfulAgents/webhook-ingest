@@ -1,0 +1,14 @@
+{
+  "id": "whep_98106727-26ad-4fe5-81c5-1ebd183627ab",
+  "name": "harness: hubspot-v3",
+  "status": "active",
+  "verification": {
+    "algorithm": "hmac-sha256",
+    "encoding": "base64",
+    "header": "x-hubspot-signature-v3",
+    "template": "{method}{url}{body}{timestamp}",
+    "timestamp_header": "x-hubspot-request-timestamp",
+    "secret": "harness_hubspot_client_secret"
+  },
+  "filterExp": null
+}
