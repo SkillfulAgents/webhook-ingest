@@ -1,6 +1,6 @@
 {
   "name": "webhook-ingest",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "Receives third-party webhooks: signature verification, registration handshakes, Microsoft Teams tokens, CEL filters, and one ingest pipeline.",
   "license": "MIT",
@@ -10,7 +10,7 @@
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
-      "import": "./dist/index.js"
+      "default": "./dist/index.js"
     }
   },
   "files": [

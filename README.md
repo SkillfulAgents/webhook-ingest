@@ -23,7 +23,7 @@ It has no server, database or queue: you pass those in. It uses only web APIs, s
 Not on the npm registry. Install the tarball from a [GitHub Release](https://github.com/SkillfulAgents/webhook-ingest/releases); npm and pnpm pin its integrity hash in the lockfile.
 
 ```sh
-npm install https://github.com/SkillfulAgents/webhook-ingest/releases/download/v0.1.0/webhook-ingest-0.1.0.tgz
+npm install https://github.com/SkillfulAgents/webhook-ingest/releases/download/v0.1.1/webhook-ingest-0.1.1.tgz
 ```
 
 To upgrade, change the URL to the new release and reinstall.
@@ -108,7 +108,7 @@ To release, bump `version`, merge, then attach the packed tarball to a GitHub re
 
 ```sh
 npm pack
-gh release create v0.1.1 webhook-ingest-0.1.1.tgz --generate-notes
+gh release create v0.1.2 webhook-ingest-0.1.2.tgz --generate-notes
 ```
 
 ## License

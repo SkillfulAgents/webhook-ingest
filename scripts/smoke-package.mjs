@@ -52,6 +52,17 @@ console.log("smoke ok: verified, filtered and refused as a consumer");
 `,
   );
   process.stdout.write(run("node", ["smoke.mjs"], work));
+
+  // Bundled apps (Electron's main process, some Workers) load it with require().
+  writeFileSync(
+    join(work, "smoke.cjs"),
+    `
+const lib = require("webhook-ingest");
+if (typeof lib.ingestWebhook !== "function") throw new Error("require() found no ingestWebhook");
+console.log("smoke ok: loads with require()");
+`,
+  );
+  process.stdout.write(run("node", ["smoke.cjs"], work));
 } finally {
   rmSync(work, { recursive: true, force: true });
 }
